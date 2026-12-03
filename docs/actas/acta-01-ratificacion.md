@@ -1,85 +1,126 @@
 # Acta 01: ratificación de decisiones y acuerdos de trabajo
 
-> Completar durante o después de la reunión. **No marcar acuerdos que no
-> ocurrieron.** Marcar con una X una sola casilla por decisión.
+> **Estado: borrador para completar y validar.** Esta plantilla no reemplaza una reunión real, las confirmaciones de los integrantes ni una autorización escrita cuando sea exigida. Registrar solo hechos y acuerdos que efectivamente ocurrieron. No inventar fechas, firmas, asistencia ni aprobaciones.
 
-- **Fecha y hora reportadas:** 22 de octubre de 2026, 23:00 (la captura adjunta no acredita que la reunión se realizara)
-- **Medio reportado:** videollamada (pendiente de confirmar)
-- **Asistentes registrados:** Alex Vásquez Pérez · Nelson Zapata Jiménez · Cristián García Bustamante (la captura adjunta no acredita asistencia)
-- **Modera:** Alex Vásquez Pérez · **Toma el acta:** (por completar)
+## 1. Datos de la reunión del equipo
 
-## 1. Decisiones (detalle completo en `docs/decisiones.md`)
+| Campo | Información |
+|---|---|
+| Fecha | Por completar |
+| Hora de inicio y finalización | Por completar |
+| Modalidad (presencial o virtual) | Por completar |
+| Lugar o medio utilizado | Por completar |
+| Moderador/a | Por completar |
+| Responsable de redactar el acta | Por completar |
 
-| ID | Propuesta en una línea | Aprobada | Modificada | Rechazada | Cambios acordados |
-|---|---|:-:|:-:|:-:|---|
-| D1 | Usuario prioritario: emprendedor o microempresario de Cochabamba con un negocio simple de comercio o servicios |si | | | |
-| D2 | MVP: formulario → cálculos fijos → FODA y demanda con IA etiquetados → informe en pantalla |si | | | |
-| D3 | El usuario ingresa los competidores que conoce; búsqueda automática en v2 (corregir Meta 1) |si | | | |
-| D4 | PDF: impresión del navegador en el MVP; PDF propio en v1.1 |si | | | |
-| D5 | Exclusiones: cuentas, pagos, app móvil, otras ciudades, panel admin, historial, asesores, otros idiomas |si | | | |
-| D6 | PostgreSQL solo con entrada e informe, id aleatorio, retención 90 días, aviso antes de enviar a la IA |si | | | |
-| D7 | LLM: OmniRoute como principal para el piloto, sujeto a prueba de viabilidad; plan B otro proveedor |si | | | |
-| D8 | Idioma español y moneda bolivianos |si | | | |
-| D9 | Git: ramas por tarea, pull request con aprobación de otra persona, `main` protegida |si | | | |
-| D10 | Solicitar por escrito al docente: prueba técnica, inicio del desarrollo y protocolo de entrevistas |si | | | |
-| D11 | Roles: Nelson (motor e IA), Cristián (pantalla y calidad), Alex (coordinación, informe, costos); corregir el informe |si | | | |
-| D12 | Meta 1: reducir 70 % el tiempo frente a hacerlo a mano, con línea base en 3 casos |si | | | |
-| D13 | Muestras: 8 a 10 entrevistas, 5 de usabilidad, 30 en la prueba piloto (ideal 43) |si | | | |
-| D14 | Herramientas: Trello, GitHub, Drive y WhatsApp |si | | | |
-| D15 | Confirmar con el docente la materia (Probabilidad y Estadística o Programación II - P2) | | | | a espera de la confirmacion|
-| D16 | Contrato API único del MVP: `POST /analisis` y `GET /health`; endpoints separados quedan para v1.1 | | | | |
+### Participantes
 
-## 2. Acuerdos de trabajo (ver `equipo/roles-y-acuerdos.md`)
-
-| Punto | Propuesta | Resultado acordado |
+| Integrante | Asistencia confirmada | Observación |
 |---|---|---|
-| Horas por persona, fase A (hasta el 24 oct) | 21 horas | |
-| Disponibilidad por persona, fase B | 3 horas por día | |
-| Reuniones | lunes, miércoles y viernes, 20:00 a 20:45, videollamada | |
-| Planificación y cierre de sprint | lunes (inicio) y viernes de la 2.ª semana (cierre), 60 min | |
-| Disponibilidad real de Alex |3 horas por día |reportado |
-| Disponibilidad real de Nelson |3 horas por día |reportado |
-| Disponibilidad real de Cristián |3 horas por día |reportado |
+| Alex Vásquez Pérez | Pendiente de confirmar en esta acta | |
+| Nelson Zapata Jiménez | Pendiente de confirmar en esta acta | |
+| Cristián García Bustamante | Pendiente de confirmar en esta acta | |
 
-Si alguien no puede cumplir las horas, se aplica el recorte del 40 % del
-documento de requisitos. ¿Se aprueba esa regla? ( ) Sí ( ) No
+## 2. Ratificación de decisiones del proyecto
 
-## 3. Compromisos
+En la reunión, revisar cada propuesta y marcar una sola opción. Si se modifica, describir el cambio. Si no se trató, dejarla pendiente.
 
-| Tarea | Responsable | Fecha límite | Hecho |
-|---|---|---|:-:|
-| Enviar solicitud formal al docente y registrar su respuesta | Alex | Por acordar | No (el envío del enlace del repositorio el 15/10 no acredita una solicitud formal ni respuesta) |
-| Aplicar entrevistas | Cristián y Alex | Por acordar | Parcial (8 resúmenes; faltan fichas completas y evidencia de consentimiento) |
-| Pedir 2 cotizaciones | Alex | Por acordar | Parcial (2 consultas enviadas el 22/10; sin respuestas; la referencia pública de TikTok no es una cotización) |
-| Verificar referencias | Alex | Por acordar | Parcial (Nelson registró la revisión; falta revisión por otra persona y corregir/delimitar el informe) |
-| Revisar los 10 casos de fórmulas | Cristián | Por acordar | No (no consta revisión independiente firmada) |
-| Prueba ampliada de viabilidad de OmniRoute (10 ideas, con autorización) | Nelson | Tras la autorización | Parcial (hay evidencia preliminar de un caso del 08/10; la prueba ampliada requiere autorización) |
-| Verificar protección de `main` | Nelson | Por acordar | Parcial (la captura no muestra el patrón de rama ni confirma que la regla esté activa para `main`) |
-| Crear tablero de Trello y compartir enlace | Alex | 22/10/26 | Sí |
+| ID | Propuesta para revisar | Aprobada | Modificada | Rechazada | Cambio u observación |
+|---|---|:---:|:---:|:---:|---|
+| D1 | Usuario prioritario: emprendedor o microempresario de Cochabamba con un negocio simple de comercio o servicios. | [ ] | [ ] | [ ] | |
+| D2 | MVP: formulario, cálculos fijos, FODA y estimación de demanda con IA identificada, e informe en pantalla. | [ ] | [ ] | [ ] | |
+| D3 | El usuario ingresa los competidores que conoce; la búsqueda automática se considera para una versión posterior. | [ ] | [ ] | [ ] | |
+| D4 | En el MVP, el informe puede imprimirse desde el navegador; la generación de PDF propia se considera para una versión posterior. | [ ] | [ ] | [ ] | |
+| D5 | Alcance inicial: excluir cuentas, pagos, aplicación móvil, otras ciudades, panel administrativo, historial, asesores e idiomas adicionales. | [ ] | [ ] | [ ] | |
+| D6 | Tratamiento de datos: almacenar solo lo necesario, usar identificador aleatorio, definir periodo de retención y avisar antes de enviar información a un servicio de IA. | [ ] | [ ] | [ ] | |
+| D7 | Evaluar OmniRoute como posible proveedor de IA, sujeto a autorización y pruebas de viabilidad; definir una alternativa. | [ ] | [ ] | [ ] | |
+| D8 | Idioma de la aplicación: español. Moneda de referencia: bolivianos (BOB). | [ ] | [ ] | [ ] | |
+| D9 | Trabajo con Git: ramas por tarea, pull requests y revisión por otra persona antes de integrar cambios en `main`. | [ ] | [ ] | [ ] | |
+| D10 | Solicitar autorización al docente antes de realizar pruebas técnicas, iniciar desarrollo o aplicar entrevistas que requieran autorización. | [ ] | [ ] | [ ] | |
+| D11 | Distribución propuesta: Nelson (motor y evaluación de IA), Cristián (interfaz y calidad), Alex (coordinación, documentación y costos). | [ ] | [ ] | [ ] | |
+| D12 | Medir la posible reducción del tiempo de análisis frente al procedimiento manual, estableciendo primero una línea base. | [ ] | [ ] | [ ] | |
+| D13 | Definir y justificar el tamaño de muestra para entrevistas, pruebas de usabilidad y piloto, respetando consentimiento y autorización. | [ ] | [ ] | [ ] | |
+| D14 | Herramientas propuestas: Trello, GitHub, Drive y WhatsApp. | [ ] | [ ] | [ ] | |
+| D15 | Confirmar con el docente cuál es la materia y el marco académico aplicable al proyecto. | [ ] | [ ] | [ ] | |
+| D16 | Propuesta de contrato API para el MVP: `POST /analisis` y `GET /health`; revisar si se ratifica o modifica. | [ ] | [ ] | [ ] | |
 
-## 4. Evidencia de la reunión
-Captura del chat de WhatsApp del 22/10/2026:
-[evidencia-coordinacion-reunion.png](evidencia-coordinacion-reunion.png).
-Muestra la coordinación para realizar la reunión y mensajes de disponibilidad
-de integrantes. Por sí sola no confirma que la reunión se haya realizado ni
-acredita la asistencia completa o los acuerdos tratados.
+## 3. Visto bueno verbal del docente (informado por el equipo)
 
-## 5. Confirmación de los asistentes
-- Alex Vásquez Pérez: (si ) confirmado el 22/10/26
-- Nelson Zapata Jiménez: (si ) confirmado el 22/10/26
-- Cristián García Bustamante: (si ) confirmado el 22/10/26
+Se informa que el docente dio un visto bueno verbal en persona. Para que este antecedente quede correctamente documentado, completar los datos siguientes según lo que realmente ocurrió. Esta constancia no debe interpretarse como autorización para actividades que el docente no haya mencionado expresamente.
 
-## 6. Para copiar al registro de `docs/decisiones.md`
+| Campo | Información por confirmar |
+|---|---|
+| Fecha en que se recibió el visto bueno | |
+| Lugar o contexto | |
+| Nombre del docente | |
+| Persona(s) del equipo que recibió(eron) el visto bueno | |
+| ¿Qué aspecto del proyecto aprobó verbalmente? | |
+| ¿Autorizó expresamente iniciar el desarrollo? | Sí / No / No se consultó |
+| ¿Autorizó expresamente pruebas técnicas con servicios externos? | Sí / No / No se consultó |
+| ¿Autorizó expresamente entrevistas o pruebas con usuarios? | Sí / No / No se consultó |
+| ¿Existe mensaje, correo o constancia posterior? | |
 
-| Fecha | IDs ratificados | Quiénes participaron | Evidencia |
-|---|---|---|---|
-| 22/10/2026 | (ej.: D1 a D9, D11 a D14) | Alex Vásquez Pérez, Nelson Zapata Jiménez y Cristián García Bustamante| `docs/actas/acta-01-ratificacion.md` y captura en `docs/07-evidencias/` |
+**Redacción para el registro:** “El equipo informa que recibió un visto bueno verbal del docente en persona respecto a: [describir exactamente el alcance]. La fecha fue [fecha] y estuvieron presentes [personas]. Se deja constancia de que esta anotación recoge el reporte del equipo y no equivale a una autorización escrita.”
 
-Cada integrante confirma por escrito (por ejemplo, un mensaje en el grupo,
-guardado como captura) que el acta refleja lo acordado.
+## 4. Acuerdos de trabajo y disponibilidad
 
-> Nota de revisión (23/10/2026): los estados de los compromisos se ajustaron a
-> la evidencia registrada en el repositorio. La captura adjunta muestra
-> coordinación y disponibilidad para reunirse; no demuestra que la reunión se
-> realizara ni acredita por sí sola su fecha, asistencia o acuerdos. Completar
-> esos datos con evidencia real si corresponde.
+| Punto | Acuerdo confirmado por el equipo |
+|---|---|
+| Horas semanales disponibles por integrante | |
+| Días y horarios disponibles | |
+| Frecuencia de reuniones | |
+| Duración de cada reunión | |
+| Herramienta para registrar tareas y avances | |
+| Criterio para reprogramar tareas o reducir alcance | |
+
+## 5. Compromisos y responsables
+
+Incluir solo tareas aceptadas por el equipo, con fechas reales y evidencia.
+
+| Tarea | Responsable aceptado | Fecha límite | Evidencia esperada | Estado |
+|---|---|---|---|---|
+| Registrar el visto bueno verbal con fecha, alcance y participantes. | | | Esta acta completada. | Pendiente |
+| Solicitar confirmación escrita al docente si la rúbrica o la institución la exige. | | | Mensaje o correo de respuesta archivado. | Pendiente |
+| Completar o verificar fichas de entrevistas y consentimientos. | | | Fichas y constancias correspondientes, protegidas. | Pendiente |
+| Obtener dos cotizaciones reales de proveedores. | | | Cotizaciones con precio, fecha y condiciones. | Pendiente |
+| Corregir y revisar de forma independiente las referencias del informe. | | | Registro de verificación y correcciones. | Pendiente |
+| Revisar los casos de prueba de fórmulas. | | | Resultados reproducibles y revisión documentada. | Pendiente |
+| Realizar pruebas ampliadas del proveedor de IA solo si están autorizadas. | | | Autorización aplicable y reporte de pruebas. | Pendiente de autorización |
+| Verificar la protección de la rama `main` y el flujo de pull requests. | | | Configuración y evidencia de revisión. | Pendiente |
+| Actualizar el tablero de tareas del equipo. | | | Tablero con responsables y fechas. | Pendiente |
+
+## 6. Observaciones y asuntos pendientes
+
+- 
+- 
+- 
+
+## 7. Confirmación de los integrantes
+
+Cada integrante debe revisar el acta y confirmar que refleja los acuerdos reales. Añadir firma o confirmación verificable según las indicaciones de la institución.
+
+| Integrante | Firma o confirmación verificable | Fecha |
+|---|---|---|
+| Alex Vásquez Pérez | | |
+| Nelson Zapata Jiménez | | |
+| Cristián García Bustamante | | |
+
+## 8. Evidencias anexas
+
+| Evidencia | Archivo o enlace |
+|---|---|
+| Coordinación o convocatoria de la reunión | |
+| Registro de asistencia o participación | |
+| Confirmaciones individuales | |
+| Documentos revisados | |
+| Constancia del visto bueno verbal, si existe | |
+| Confirmación escrita del docente, si se obtiene | |
+
+## 9. Estado de la pregunta 46
+
+La pregunta 46 podrá considerarse respaldada cuando el acta esté completada con acuerdos reales, confirmaciones de los integrantes y evidencias. El visto bueno verbal informado por el equipo debe registrarse con su alcance exacto; no debe presentarse como autorización escrita ni ampliarse a actividades que no fueron autorizadas.
+
+---
+
+**Última actualización documental:** 3 de diciembre de 2026.  
+**Estado:** borrador pendiente de completar y validar por el equipo.

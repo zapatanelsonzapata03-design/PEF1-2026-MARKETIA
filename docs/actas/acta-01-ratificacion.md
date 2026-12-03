@@ -44,7 +44,7 @@ Revisar cada propuesta en una reunión del equipo y marcar una sola opción. Si 
 
 ## 3. Retroalimentación del docente (visto bueno verbal informado por el equipo)
 
-Según lo informado por el equipo, el jueves 26 de noviembre de 2026 el docente dio un visto bueno verbal en persona: comentó que el proyecto estaba interesante, aunque todavía tenía algunas observaciones. También recomendó complementar el proyecto con datos de elecciones de otros países o de elecciones departamentales.
+Según lo informado por el equipo, el jueves 26 de noviembre de 2026 el docente dio un visto bueno verbal en persona: comentó que el proyecto estaba interesante, aunque todavía tenía algunas observaciones. También recomendó trabajar en dos aspectos: analizar resultados de votaciones y utilizar datos electorales de otros países o de elecciones departamentales como información complementaria del proyecto.
 
 Esta retroalimentación se registra como orientación académica verbal. No se interpreta automáticamente como aprobación final del proyecto ni como autorización expresa para iniciar desarrollo, realizar pruebas técnicas con servicios externos o entrevistar usuarios.
 
@@ -60,11 +60,11 @@ Esta retroalimentación se registra como orientación académica verbal. No se i
 
 ### Acción derivada de la retroalimentación
 
-1. Identificar qué datos electorales recomendó utilizar el docente y qué relación deben tener con el objetivo de MarketIA.
-2. Buscar fuentes oficiales y comparables de otros países y/o de elecciones departamentales.
-3. Registrar institución responsable, país o departamento, proceso electoral, año, variables, enlace, fecha de consulta y condiciones de uso.
-4. Explicar en el informe cómo esos datos complementan el proyecto. No presentarlos como evidencia de mercado para emprendedores sin justificar su pertinencia.
-5. Presentar al docente la selección de fuentes y el modo de análisis para confirmar que responde a su observación.
+1. **Análisis de resultados electorales:** seleccionar uno o más procesos y analizar votos válidos, participación, abstención y variaciones por departamento o municipio, según las variables disponibles.
+2. **Comparación internacional o departamental:** comparar los resultados de procesos de otros países o de elecciones departamentales, cuidando que las definiciones y periodos sean comparables.
+3. **Complemento para MarketIA:** utilizar los datos como contexto territorial, demográfico o de participación ciudadana, explicando sus límites. Los resultados electorales no miden directamente la demanda de un producto o negocio.
+4. Buscar fuentes oficiales y registrar institución responsable, país o departamento, proceso electoral, año, variables, enlace, fecha de consulta y condiciones de uso.
+5. Presentar al docente la selección de fuentes, los cálculos y la forma de incorporación para confirmar que responde a su observación.
 
 ## 4. Acuerdos de trabajo y disponibilidad
 
@@ -81,8 +81,10 @@ Esta retroalimentación se registra como orientación académica verbal. No se i
 | Tarea | Responsable aceptado | Fecha límite | Evidencia esperada | Estado |
 |---|---|---|---|---|
 | Registrar y precisar la retroalimentación verbal del docente. | | | Esta acta completada y validada. | Pendiente |
-| Investigar datos electorales oficiales de otros países o elecciones departamentales. | | | Matriz de fuentes y datos consultables. | Pendiente |
-| Explicar la relación de esos datos con el objetivo de MarketIA. | | | Apartado metodológico actualizado. | Pendiente |
+| Reunir datos oficiales de resultados de votación y participación de procesos electorales seleccionados. | | | Base o matriz de datos con fuentes y variables documentadas. | Pendiente |
+| Analizar resultados: votos, participación, abstención y diferencias territoriales o temporales según los datos disponibles. | | | Tablas, porcentajes, gráficos e interpretación estadística. | Pendiente |
+| Comparar elecciones de otros países y/o elecciones departamentales con criterios comparables. | | | Cuadro comparativo con metodología y limitaciones. | Pendiente |
+| Explicar cómo los datos electorales complementan MarketIA sin confundirlos con mediciones de demanda comercial. | | | Apartado metodológico y justificación en el informe. | Pendiente |
 | Consultar al docente si el visto bueno incluye autorización para desarrollo y pruebas. | | | Confirmación con alcance claro. | Pendiente |
 | Completar fichas de entrevistas y consentimientos. | | | Fichas y constancias correspondientes. | Pendiente |
 | Obtener dos cotizaciones reales de proveedores. | | | Cotizaciones con precio, fecha y condiciones. | Pendiente |

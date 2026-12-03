@@ -1,6 +1,6 @@
 # Acta 01: ratificación de decisiones y acuerdos de trabajo
 
-> **Estado: borrador para completar y validar.** Esta plantilla no reemplaza una reunión real, las confirmaciones de los integrantes ni una autorización escrita cuando sea exigida. Registrar solo hechos y acuerdos que efectivamente ocurrieron. No inventar fechas, firmas, asistencia ni aprobaciones.
+> **Estado: borrador para completar y validar.** Registrar solo hechos y acuerdos que efectivamente ocurrieron. No inventar fechas, firmas, asistencia ni aprobaciones.
 
 ## 1. Datos de la reunión del equipo
 
@@ -8,10 +8,8 @@
 |---|---|
 | Fecha | Por completar |
 | Hora de inicio y finalización | Por completar |
-| Modalidad (presencial o virtual) | Por completar |
-| Lugar o medio utilizado | Por completar |
-| Moderador/a | Por completar |
-| Responsable de redactar el acta | Por completar |
+| Modalidad y lugar | Por completar |
+| Moderador/a y responsable de redactar | Por completar |
 
 ### Participantes
 
@@ -23,7 +21,7 @@
 
 ## 2. Ratificación de decisiones del proyecto
 
-En la reunión, revisar cada propuesta y marcar una sola opción. Si se modifica, describir el cambio. Si no se trató, dejarla pendiente.
+Revisar cada propuesta en una reunión del equipo y marcar una sola opción. Si se modifica, describir el cambio. Si no se trató, dejarla pendiente.
 
 | ID | Propuesta para revisar | Aprobada | Modificada | Rechazada | Cambio u observación |
 |---|---|:---:|:---:|:---:|---|
@@ -35,32 +33,38 @@ En la reunión, revisar cada propuesta y marcar una sola opción. Si se modifica
 | D6 | Tratamiento de datos: almacenar solo lo necesario, usar identificador aleatorio, definir periodo de retención y avisar antes de enviar información a un servicio de IA. | [ ] | [ ] | [ ] | |
 | D7 | Evaluar OmniRoute como posible proveedor de IA, sujeto a autorización y pruebas de viabilidad; definir una alternativa. | [ ] | [ ] | [ ] | |
 | D8 | Idioma de la aplicación: español. Moneda de referencia: bolivianos (BOB). | [ ] | [ ] | [ ] | |
-| D9 | Trabajo con Git: ramas por tarea, pull requests y revisión por otra persona antes de integrar cambios en `main`. | [ ] | [ ] | [ ] | |
+| D9 | Trabajo con Git: ramas por tarea, pull requests y revisión por otra persona antes de integrar cambios en main. | [ ] | [ ] | [ ] | |
 | D10 | Solicitar autorización al docente antes de realizar pruebas técnicas, iniciar desarrollo o aplicar entrevistas que requieran autorización. | [ ] | [ ] | [ ] | |
 | D11 | Distribución propuesta: Nelson (motor y evaluación de IA), Cristián (interfaz y calidad), Alex (coordinación, documentación y costos). | [ ] | [ ] | [ ] | |
 | D12 | Medir la posible reducción del tiempo de análisis frente al procedimiento manual, estableciendo primero una línea base. | [ ] | [ ] | [ ] | |
 | D13 | Definir y justificar el tamaño de muestra para entrevistas, pruebas de usabilidad y piloto, respetando consentimiento y autorización. | [ ] | [ ] | [ ] | |
 | D14 | Herramientas propuestas: Trello, GitHub, Drive y WhatsApp. | [ ] | [ ] | [ ] | |
 | D15 | Confirmar con el docente cuál es la materia y el marco académico aplicable al proyecto. | [ ] | [ ] | [ ] | |
-| D16 | Propuesta de contrato API para el MVP: `POST /analisis` y `GET /health`; revisar si se ratifica o modifica. | [ ] | [ ] | [ ] | |
+| D16 | Propuesta de contrato API para el MVP: POST /analisis y GET /health; revisar si se ratifica o modifica. | [ ] | [ ] | [ ] | |
 
-## 3. Visto bueno verbal del docente (informado por el equipo)
+## 3. Retroalimentación del docente (visto bueno verbal informado por el equipo)
 
-Se informa que el docente dio un visto bueno verbal en persona. Para que este antecedente quede correctamente documentado, completar los datos siguientes según lo que realmente ocurrió. Esta constancia no debe interpretarse como autorización para actividades que el docente no haya mencionado expresamente.
+Según lo informado por el equipo, el jueves 26 de noviembre de 2026 el docente dio un visto bueno verbal en persona: comentó que el proyecto estaba interesante, aunque todavía tenía algunas observaciones. También recomendó complementar el proyecto con datos de elecciones de otros países o de elecciones departamentales.
 
-| Campo | Información por confirmar |
+Esta retroalimentación se registra como orientación académica verbal. No se interpreta automáticamente como aprobación final del proyecto ni como autorización expresa para iniciar desarrollo, realizar pruebas técnicas con servicios externos o entrevistar usuarios.
+
+| Aspecto | Registro |
 |---|---|
-| Fecha en que se recibió el visto bueno | |
-| Lugar o contexto | |
-| Nombre del docente | |
-| Persona(s) del equipo que recibió(eron) el visto bueno | |
-| ¿Qué aspecto del proyecto aprobó verbalmente? | |
-| ¿Autorizó expresamente iniciar el desarrollo? | Sí / No / No se consultó |
-| ¿Autorizó expresamente pruebas técnicas con servicios externos? | Sí / No / No se consultó |
-| ¿Autorizó expresamente entrevistas o pruebas con usuarios? | Sí / No / No se consultó |
-| ¿Existe mensaje, correo o constancia posterior? | |
+| Fecha informada | Jueves 26 de noviembre de 2026 (confirmar si la fecha exacta fue otra) |
+| Modalidad | Comentario verbal en persona |
+| Valoración del docente | Indicó que el proyecto estaba interesante y dio un visto bueno, con observaciones pendientes. |
+| Recomendación de investigación | Buscar datos de elecciones de otros países o de elecciones departamentales para complementar el proyecto. |
+| Observaciones adicionales | Completar con las observaciones concretas que recuerde el equipo. |
+| Integrantes presentes | Por confirmar |
+| Alcance de autorización para desarrollo o pruebas | No consta; consultar y registrar por separado. |
 
-**Redacción para el registro:** “El equipo informa que recibió un visto bueno verbal del docente en persona respecto a: [describir exactamente el alcance]. La fecha fue [fecha] y estuvieron presentes [personas]. Se deja constancia de que esta anotación recoge el reporte del equipo y no equivale a una autorización escrita.”
+### Acción derivada de la retroalimentación
+
+1. Identificar qué datos electorales recomendó utilizar el docente y qué relación deben tener con el objetivo de MarketIA.
+2. Buscar fuentes oficiales y comparables de otros países y/o de elecciones departamentales.
+3. Registrar institución responsable, país o departamento, proceso electoral, año, variables, enlace, fecha de consulta y condiciones de uso.
+4. Explicar en el informe cómo esos datos complementan el proyecto. No presentarlos como evidencia de mercado para emprendedores sin justificar su pertinencia.
+5. Presentar al docente la selección de fuentes y el modo de análisis para confirmar que responde a su observación.
 
 ## 4. Acuerdos de trabajo y disponibilidad
 
@@ -68,36 +72,36 @@ Se informa que el docente dio un visto bueno verbal en persona. Para que este an
 |---|---|
 | Horas semanales disponibles por integrante | |
 | Días y horarios disponibles | |
-| Frecuencia de reuniones | |
-| Duración de cada reunión | |
+| Frecuencia y duración de reuniones | |
 | Herramienta para registrar tareas y avances | |
 | Criterio para reprogramar tareas o reducir alcance | |
 
 ## 5. Compromisos y responsables
 
-Incluir solo tareas aceptadas por el equipo, con fechas reales y evidencia.
-
 | Tarea | Responsable aceptado | Fecha límite | Evidencia esperada | Estado |
 |---|---|---|---|---|
-| Registrar el visto bueno verbal con fecha, alcance y participantes. | | | Esta acta completada. | Pendiente |
-| Solicitar confirmación escrita al docente si la rúbrica o la institución la exige. | | | Mensaje o correo de respuesta archivado. | Pendiente |
-| Completar o verificar fichas de entrevistas y consentimientos. | | | Fichas y constancias correspondientes, protegidas. | Pendiente |
+| Registrar y precisar la retroalimentación verbal del docente. | | | Esta acta completada y validada. | Pendiente |
+| Investigar datos electorales oficiales de otros países o elecciones departamentales. | | | Matriz de fuentes y datos consultables. | Pendiente |
+| Explicar la relación de esos datos con el objetivo de MarketIA. | | | Apartado metodológico actualizado. | Pendiente |
+| Consultar al docente si el visto bueno incluye autorización para desarrollo y pruebas. | | | Confirmación con alcance claro. | Pendiente |
+| Completar fichas de entrevistas y consentimientos. | | | Fichas y constancias correspondientes. | Pendiente |
 | Obtener dos cotizaciones reales de proveedores. | | | Cotizaciones con precio, fecha y condiciones. | Pendiente |
-| Corregir y revisar de forma independiente las referencias del informe. | | | Registro de verificación y correcciones. | Pendiente |
+| Corregir y revisar independientemente las referencias. | | | Registro de verificación y correcciones. | Pendiente |
 | Revisar los casos de prueba de fórmulas. | | | Resultados reproducibles y revisión documentada. | Pendiente |
-| Realizar pruebas ampliadas del proveedor de IA solo si están autorizadas. | | | Autorización aplicable y reporte de pruebas. | Pendiente de autorización |
-| Verificar la protección de la rama `main` y el flujo de pull requests. | | | Configuración y evidencia de revisión. | Pendiente |
-| Actualizar el tablero de tareas del equipo. | | | Tablero con responsables y fechas. | Pendiente |
+| Realizar pruebas ampliadas de IA solo si están autorizadas. | | | Autorización aplicable y reporte. | Pendiente de autorización |
+| Verificar protección de main y flujo de pull requests. | | | Configuración y evidencia de revisión. | Pendiente |
+| Actualizar tablero de tareas. | | | Tablero con responsables y fechas. | Pendiente |
 
 ## 6. Observaciones y asuntos pendientes
 
-- 
-- 
-- 
+- Completar las observaciones concretas que hizo el docente.
+- Confirmar quiénes estuvieron presentes durante la conversación.
+- Confirmar si el docente autorizó expresamente alguna actividad adicional al visto bueno verbal.
+- Revisar con el docente la pertinencia y el alcance de los datos electorales sugeridos.
 
 ## 7. Confirmación de los integrantes
 
-Cada integrante debe revisar el acta y confirmar que refleja los acuerdos reales. Añadir firma o confirmación verificable según las indicaciones de la institución.
+Cada integrante debe revisar el acta y confirmar que refleja los hechos y acuerdos reales. Añadir firma o confirmación verificable según las indicaciones de la institución.
 
 | Integrante | Firma o confirmación verificable | Fecha |
 |---|---|---|
@@ -109,16 +113,14 @@ Cada integrante debe revisar el acta y confirmar que refleja los acuerdos reales
 
 | Evidencia | Archivo o enlace |
 |---|---|
-| Coordinación o convocatoria de la reunión | |
-| Registro de asistencia o participación | |
-| Confirmaciones individuales | |
-| Documentos revisados | |
-| Constancia del visto bueno verbal, si existe | |
+| Registro de la conversación con el docente, si existe | |
+| Confirmación de los integrantes | |
+| Fuentes oficiales de datos electorales investigadas | |
 | Confirmación escrita del docente, si se obtiene | |
 
 ## 9. Estado de la pregunta 46
 
-La pregunta 46 podrá considerarse respaldada cuando el acta esté completada con acuerdos reales, confirmaciones de los integrantes y evidencias. El visto bueno verbal informado por el equipo debe registrarse con su alcance exacto; no debe presentarse como autorización escrita ni ampliarse a actividades que no fueron autorizadas.
+Existe un visto bueno verbal informado por el equipo y se ha registrado la retroalimentación recibida. Para cerrar la pregunta, completar y validar esta acta, incorporar las confirmaciones de los integrantes y precisar el alcance de las observaciones y de cualquier autorización. No presentar el visto bueno verbal como autorización escrita ni como aprobación final si el docente no lo expresó así.
 
 ---
 

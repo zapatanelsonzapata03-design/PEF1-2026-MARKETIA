@@ -40,9 +40,9 @@ Detalle: [alcance y requisitos del MVP](docs/02-requisitos/alcance-mvp-y-requisi
 
 ## Retroalimentación académica reciente
 
-El equipo informa que el jueves 26 de noviembre de 2026 recibió en persona un visto bueno verbal del docente: señaló que el proyecto estaba interesante, aunque tenía algunas observaciones. También recomendó complementar el trabajo investigando datos de elecciones de otros países o de elecciones departamentales.
+El equipo informa que el jueves 26 de noviembre de 2026 recibió en persona un visto bueno verbal del docente: señaló que el proyecto estaba interesante, aunque tenía algunas observaciones. También recomendó trabajar en dos aspectos: (1) analizar resultados de votaciones, como votos, participación y abstención; y (2) utilizar datos electorales de otros países o de elecciones departamentales como complemento contextual de la investigación.
 
-**Próximo paso:** identificar fuentes oficiales de esos datos, explicar su relación con el objetivo de MarketIA y validar con el docente cómo deben incorporarse. Esta retroalimentación se registra como orientación verbal; no se presenta como autorización escrita ni como aprobación final.
+**Cómo se incorporará:** se buscarán fuentes oficiales, se compararán procesos y territorios cuando los datos sean compatibles y se presentarán tablas, porcentajes y gráficos con su interpretación. Estos datos servirán como contexto territorial y estadístico; no se tomarán como una medición directa de la demanda de un negocio. Esta retroalimentación se registra como orientación verbal y no como autorización escrita ni aprobación final.
 
 El registro detallado está en [Acta 01](docs/actas/acta-01-ratificacion.md).
 
@@ -74,7 +74,9 @@ Actualizado el **3 de diciembre de 2026**. El equipo ha informado un visto bueno
 
 - [ ] Completar y validar el Acta 01 con los tres integrantes.
 - [ ] Precisar las observaciones del docente y el alcance de su visto bueno verbal.
-- [ ] Investigar fuentes oficiales de datos electorales de otros países o de elecciones departamentales y justificar su pertinencia para MarketIA.
+- [ ] Reunir datos oficiales de resultados de votación, participación y abstención.
+- [ ] Analizar y comparar resultados electorales de procesos seleccionados, incluyendo elecciones departamentales y/o de otros países.
+- [ ] Incorporar los hallazgos como contexto estadístico complementario, explicando sus límites y su relación con MarketIA.
 - [ ] Corregir y revisar independientemente las referencias del informe.
 - [ ] Completar fichas de entrevistas y consentimientos correspondientes.
 - [ ] Obtener dos cotizaciones reales de proveedores.
